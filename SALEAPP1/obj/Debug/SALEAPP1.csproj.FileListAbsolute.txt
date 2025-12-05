@@ -1,0 +1,13 @@
+D:\Computing\SEM1\Programming\LAB\SALEAPP1\SALEAPP1\bin\Debug\SALEAPP1.exe.config
+D:\Computing\SEM1\Programming\LAB\SALEAPP1\SALEAPP1\bin\Debug\SALEAPP1.exe
+D:\Computing\SEM1\Programming\LAB\SALEAPP1\SALEAPP1\bin\Debug\SALEAPP1.pdb
+D:\Computing\SEM1\Programming\LAB\SALEAPP1\SALEAPP1\obj\Debug\SALEAPP1.csproj.AssemblyReference.cache
+D:\Computing\SEM1\Programming\LAB\SALEAPP1\SALEAPP1\obj\Debug\SALEAPP1.frmLogin.resources
+D:\Computing\SEM1\Programming\LAB\SALEAPP1\SALEAPP1\obj\Debug\SALEAPP1.frmStaff.resources
+D:\Computing\SEM1\Programming\LAB\SALEAPP1\SALEAPP1\obj\Debug\SALEAPP1.frmMainForm.resources
+D:\Computing\SEM1\Programming\LAB\SALEAPP1\SALEAPP1\obj\Debug\SALEAPP1.Properties.Resources.resources
+D:\Computing\SEM1\Programming\LAB\SALEAPP1\SALEAPP1\obj\Debug\SALEAPP1.csproj.GenerateResource.cache
+D:\Computing\SEM1\Programming\LAB\SALEAPP1\SALEAPP1\obj\Debug\SALEAPP1.csproj.CoreCompileInputs.cache
+D:\Computing\SEM1\Programming\LAB\SALEAPP1\SALEAPP1\obj\Debug\SALEAPP1.exe
+D:\Computing\SEM1\Programming\LAB\SALEAPP1\SALEAPP1\obj\Debug\SALEAPP1.pdb
+D:\Computing\SEM1\Programming\LAB\SALEAPP1\SALEAPP1\obj\Debug\SALEAPP1.frmBill.resources
